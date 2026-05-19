@@ -1,0 +1,14 @@
+[project]
+name = "academic-review-mcp"
+version = "0.1.0"
+description = "MCP tools for academic review manuscript workflows, BibTeX export, and reference verification."
+requires-python = ">=3.10"
+dependencies = [
+  "fastmcp",
+  "requests",
+  "paper-search-mcp",
+]
+
+[project.scripts]
+academic-review-mcp = "server:mcp.run"
+

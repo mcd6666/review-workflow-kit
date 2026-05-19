@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "academic-review-mcp": {
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "E:\\path\\to\\review-workflow-kit\\mcp\\academic-review-mcp\\start.ps1"
+      ]
+    }
+  }
+}
+

@@ -1,0 +1,3 @@
+display_name: Academic Review Workflow
+short_description: Review manuscript workflow for structure, literature search, citations, BibTeX, tables, and figures.
+default_prompt: Help me improve an academic review manuscript, including structure, literature search, citation verification, BibTeX export, tables, and submission figures.
